@@ -1,31 +1,7 @@
-
-# Dependencies
 node_modules/
-
-# Build files
+.cache/
+.DS_Store
 dist/
 build/
-
-# Cache files
-.cache/
-.npm/
-.eslintcache/
-.parcel-cache/
-
-# Puppeteer cache
-.puppeteer/
-.cache/puppeteer/
-
-# Environment files
 .env
-.env.local
-.env.development.local
-.env.production.local
-
-# Logs
-npm-debug.log*
-yarn-debug.log*
 *.log
-
-# OS files
-.DS_Store
