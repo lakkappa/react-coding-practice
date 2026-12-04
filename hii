@@ -1,0 +1,7 @@
+hii
+
+git config --global lakkappa
+git config --global luckypujar5@gmail.com
+
+protocol=https
+host=github.com
